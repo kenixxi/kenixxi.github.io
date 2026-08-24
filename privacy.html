@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — KeniX</title>
+<meta name="description" content="What data KeniX apps collect, where it lives, and how to get it deleted.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=Public+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --void:#0B1015;--steel:#131C24;--panel:#18242E;--edge:#243642;
+  --brass:#C8A45C;--brass-dim:#8A7239;--alarm:#D9483B;
+  --mist:#8FA3AE;--clear:#EDF2F4;
+  --display:'Archivo',system-ui,sans-serif;
+  --body:'Public Sans',system-ui,sans-serif;
+  --data:'JetBrains Mono',ui-monospace,monospace;
+  --gut:clamp(20px,5vw,64px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--void);color:var(--clear);font-family:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--brass);text-decoration:none;border-bottom:1px solid transparent}
+a:hover{border-bottom-color:var(--brass)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 var(--gut)}
+
+.tag{font-family:var(--data);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(36px,6vw,64px);line-height:1;letter-spacing:-.035em;margin:14px 0 18px}
+h2{font-family:var(--display);font-weight:900;font-size:clamp(21px,2.7vw,27px);letter-spacing:-.02em;margin:44px 0 14px;line-height:1.15}
+h3{font-family:var(--display);font-weight:700;font-size:17px;margin:24px 0 8px}
+p{margin:0 0 14px;color:#C6D3DA}
+ul{margin:0 0 16px;padding-left:20px;color:#C6D3DA}
+li{margin-bottom:7px}
+strong{color:var(--clear)}
+
+nav{position:sticky;top:0;z-index:60;background:rgba(11,16,21,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--edge)}
+.nav-in{display:flex;align-items:center;height:64px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:900;font-size:18px;color:var(--clear);border:0}
+.brand:hover{border:0}
+.mark{width:23px;height:23px;flex:none}
+.nav-in .back{margin-left:auto;font-family:var(--data);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mist);border:0}
+.nav-in .back:hover{color:var(--brass);border:0}
+
+header{padding:clamp(48px,7vw,86px) 0 8px}
+.updated{font-family:var(--data);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mist)}
+
+.summary{border:1px solid var(--edge);border-left:2px solid var(--brass);background:var(--steel);padding:22px 24px;margin:28px 0 8px}
+.summary h2{margin:0 0 12px;font-size:18px}
+.summary ul{margin-bottom:0}
+
+.flag{border:1px solid var(--brass-dim);background:rgba(200,164,92,.07);padding:18px 20px;margin:18px 0}
+.flag h3{margin-top:0;color:var(--brass)}
+.flag p:last-child{margin-bottom:0}
+
+section{padding-bottom:8px}
+main{padding-bottom:clamp(50px,7vw,90px)}
+.rule{height:1px;background:var(--edge);border:0;margin:40px 0 0}
+
+table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border:1px solid var(--edge);vertical-align:top}
+th{background:var(--steel);font-family:var(--data);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--brass);font-weight:400}
+td{color:#C6D3DA}
+
+footer{border-top:1px solid var(--edge);padding:36px 0 52px;background:var(--steel)}
+.foot-links{display:flex;flex-wrap:wrap;gap:20px;font-size:13.5px;color:var(--mist)}
+.foot-links a{color:var(--mist);border:0}
+.foot-links a:hover{color:var(--brass)}
+.disclaimer{font-size:11.5px;color:#5C6D78;margin-top:22px;line-height:1.6}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="/">
+      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M4 4v16M4 12l9-8M4 12l9 8" stroke="#C8A45C" stroke-width="1.8" stroke-linecap="square"/>
+        <circle cx="19" cy="12" r="2.2" fill="#C8A45C"/>
+      </svg>
+      KENIX
+    </a>
+    <a class="back" href="/">← Back</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <span class="tag">Privacy</span>
+    <h1>What is collected, and what isn't.</h1>
+    <p class="updated">Last updated 21 August 2026</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="summary">
+    <h2>The short version</h2>
+    <ul>
+      <li>The websites set no cookies and run no analytics or ads.</li>
+      <li>Lock only stores data if you choose to create an account.</li>
+      <li>Your Riot password is never asked for and never seen.</li>
+      <li><strong>Profiles are public to other signed-in Lock users</strong> — that is how the in-app user search works.</li>
+      <li>Ask by email and your account and everything in it gets deleted.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>Who is responsible</h2>
+    <p>These apps and websites are run by an individual developer operating as <strong>KeniX</strong>, based in Poland. For anything in this policy, including requests to see or delete your data, write to <a href="mailto:kenixio777@gmail.com">kenixio777@gmail.com</a>.</p>
+    <p>Because the operator is in the EU, the GDPR applies to everyone using these apps, wherever you live.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>The websites</h2>
+    <p><strong>kenix.app</strong> and <strong>kenix.app/Lock</strong> are static pages. They set no cookies, run no analytics, show no ads, and have no login. Nothing you do on them is recorded by KeniX.</p>
+    <p>Three third parties do see your IP address purely because your browser has to fetch files from them:</p>
+    <table>
+      <tr><th>Service</th><th>Why it is used</th><th>What it sees</th></tr>
+      <tr><td>GitHub Pages</td><td>Hosts the pages</td><td>IP address, standard server logs</td></tr>
+      <tr><td>Google Fonts</td><td>Loads the typefaces</td><td>IP address</td></tr>
+      <tr><td>Riot Data Dragon</td><td>Loads champion artwork</td><td>IP address</td></tr>
+    </table>
+    <p>This is ordinary technical logging that happens whenever a browser requests a file. None of it is combined into a profile of you by KeniX, and KeniX has no access to those logs.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>The Lock app</h2>
+
+    <h3>If you never create an account</h3>
+    <p>Lock works without one. In that mode nothing leaves your computer. Your champion pool and settings sit in a file on your own machine.</p>
+
+    <h3>If you create an account</h3>
+    <p>An account exists so your pool and stats follow you between machines and so other players can look you up. Creating one stores:</p>
+    <ul>
+      <li><strong>Email address</strong> — to identify the account, send the verification link, and reset a password.</li>
+      <li><strong>Password</strong> — stored only as a cryptographic hash by Google Firebase Authentication. It is never visible to KeniX in readable form.</li>
+      <li><strong>Display name</strong> — the nickname you pick.</li>
+      <li><strong>Champion pool</strong> — the champions you commit to.</li>
+      <li><strong>Match record</strong> — wins, losses, kills, deaths, assists and the KDA calculated from them.</li>
+      <li><strong>Summoner name and rank</strong> — if you choose to add them.</li>
+    </ul>
+
+    <div class="flag">
+      <h3>Other users can see your profile</h3>
+      <p>Lock has a user search. Any signed-in Lock user can find your <strong>display name, summoner name, champion pool, win/loss record, KDA and rank</strong>. This is the point of the feature, but it is worth being explicit: treat everything above as public.</p>
+      <p>Your <strong>email address is never shown to other users</strong> and is not searchable.</p>
+    </div>
+
+    <h3>What Lock never collects</h3>
+    <ul>
+      <li>Your Riot or League of Legends password. Lock reads a temporary file the League Client writes on your own computer, which never leaves your machine.</li>
+      <li>Chat messages, voice, screenshots or anything else from your games.</li>
+      <li>Files, browsing history or any other program on your computer.</li>
+      <li>Payment details. Everything is free and there is nothing to buy.</li>
+    </ul>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Where the data lives</h2>
+    <p>Account data is held in <strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore), in Google's <strong>European</strong> region. Google acts as the processor; KeniX decides what is stored and why.</p>
+    <p>Google's own handling of that data is covered by their <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy documentation</a>.</p>
+
+    <h2>Why it is allowed to be stored</h2>
+    <p>Under the GDPR the legal basis is <strong>performance of a contract</strong> — you asked for an account, and the data listed above is what an account consists of. There is no advertising or profiling basis, because there is no advertising or profiling.</p>
+
+    <h2>How long it is kept</h2>
+    <p>Until you ask for it to be deleted. There is no automatic expiry. Accounts that are never verified may be cleared out periodically.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Your rights</h2>
+    <p>Under the GDPR you can ask to:</p>
+    <ul>
+      <li>See a copy of everything stored about you</li>
+      <li>Correct anything wrong</li>
+      <li>Delete your account and all its data</li>
+      <li>Receive your data in a portable file</li>
+      <li>Object to how it is being handled</li>
+    </ul>
+    <p>Email <a href="mailto:kenixio777@gmail.com">kenixio777@gmail.com</a> from the address on the account. This is a one-person project, so expect a human reply rather than an instant automated one, within 30 days at the latest.</p>
+    <p>If you are unhappy with the response, you can complain to your national data protection authority. In Poland that is the <span style="color:var(--clear)">Urząd Ochrony Danych Osobowych (UODO)</span>.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Age</h2>
+    <p>League of Legends has its own minimum age requirements, and Lock accounts follow the same principle: do not create one if you are under 13, or under the minimum digital-consent age in your country, which is 16 in some EU states. If you believe a child has created an account, email the address above and it will be removed.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes in a way that affects what is collected or who can see it, the date at the top changes and the change will be noted in the app's release notes. Continuing to use the app after that means the new version applies.</p>
+
+    <h2>Contact</h2>
+    <p>Everything above, and anything not covered: <a href="mailto:kenixio777@gmail.com">kenixio777@gmail.com</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="/">kenix.app</a>
+      <a href="/Lock/">Lock</a>
+      <a href="https://github.com/kenixxi" rel="noopener">GitHub</a>
+    </div>
+    <p class="disclaimer">These are independent projects and are not endorsed by Riot Games. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  </div>
+</footer>
+
+</body>
+</html>
