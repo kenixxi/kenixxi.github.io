@@ -1,0 +1,69 @@
+{
+  "heretic": 1,
+  "name": "Kenix",
+  "widgets": [
+    {
+      "type": "weather",
+      "title": "Pogoda — Łuków",
+      "size": 1,
+      "city": "Łuków"
+    },
+    {
+      "type": "api",
+      "title": "League of Legends",
+      "size": 1,
+      "url": "https://ddragon.leagueoflegends.com/api/versions.json",
+      "mode": "stat",
+      "valuePath": "0",
+      "format": "upper",
+      "prefix": "Patch ",
+      "label": "aktualna wersja gry (Data Dragon)",
+      "refresh": 3600
+    },
+    {
+      "type": "rss",
+      "title": "Path of Exile — newsy",
+      "size": 1,
+      "url": "https://www.pathofexile.com/news/rss",
+      "count": 6
+    },
+    {
+      "type": "api",
+      "title": "Darmowe gry na PC",
+      "size": 1,
+      "url": "https://www.gamerpower.com/api/giveaways?platform=pc&type=game&sort-by=date",
+      "mode": "list",
+      "listPath": ".",
+      "itemTemplate": "{{title}} · {{worth}}",
+      "linkPath": "open_giveaway_url",
+      "max": 7,
+      "refresh": 3600
+    },
+    {
+      "type": "api",
+      "title": "Moje repo (GitHub)",
+      "size": 1,
+      "url": "https://api.github.com/users/kenixxi/repos?sort=pushed&per_page=6",
+      "mode": "list",
+      "listPath": ".",
+      "itemTemplate": "{{name}} · {{pushed_at|ago}}",
+      "linkPath": "html_url",
+      "max": 6,
+      "refresh": 1800
+    },
+    {
+      "type": "links",
+      "title": "Gaming",
+      "size": 2,
+      "items": [
+        { "title": "op.gg", "url": "https://www.op.gg/" },
+        { "title": "u.gg", "url": "https://u.gg/" },
+        { "title": "poe.ninja", "url": "https://poe.ninja/" },
+        { "title": "PoE Trade", "url": "https://www.pathofexile.com/trade" },
+        { "title": "pobb.in", "url": "https://pobb.in/" },
+        { "title": "Twitch Dashboard", "url": "https://dashboard.twitch.tv/" },
+        { "title": "kenix.app", "url": "https://kenix.app/" }
+      ]
+    }
+  ]
+}
