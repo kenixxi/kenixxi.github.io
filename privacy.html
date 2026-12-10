@@ -93,7 +93,7 @@ footer{border-top:1px solid var(--edge);padding:36px 0 52px;background:var(--ste
   <div class="wrap">
     <span class="tag">Privacy</span>
     <h1>What is collected, and what isn't.</h1>
-    <p class="updated">Last updated 21 August 2026</p>
+    <p class="updated">Last updated 10 December 2026</p>
   </div>
 </header>
 
@@ -104,9 +104,10 @@ footer{border-top:1px solid var(--edge);padding:36px 0 52px;background:var(--ste
     <ul>
       <li>The websites set no cookies and run no analytics or ads.</li>
       <li>Lock only stores data if you choose to create an account.</li>
+      <li>OMERTA never goes online. It reads how loud Discord is, not what anyone says.</li>
       <li>Your Riot password is never asked for and never seen.</li>
-      <li><strong>Profiles are public to other signed-in Lock users</strong> — that is how the in-app user search works.</li>
-      <li>Ask by email and your account and everything in it gets deleted.</li>
+      <li><strong>Lock profiles are public to other signed-in Lock users</strong> — that is how the in-app user search works.</li>
+      <li>Ask by email and your Lock account and everything in it gets deleted.</li>
     </ul>
   </div>
 
@@ -120,15 +121,15 @@ footer{border-top:1px solid var(--edge);padding:36px 0 52px;background:var(--ste
 
   <section>
     <h2>The websites</h2>
-    <p><strong>kenix.app</strong> and <strong>kenix.app/Lock</strong> are static pages. They set no cookies, run no analytics, show no ads, and have no login. Nothing you do on them is recorded by KeniX.</p>
-    <p>Three third parties do see your IP address purely because your browser has to fetch files from them:</p>
+    <p><strong>kenix.app</strong>, <strong>kenix.app/Lock</strong> and <strong>kenix.app/omerta</strong> are static pages. They set no cookies, run no analytics, show no ads, and have no login. Nothing you do on them is recorded by KeniX.</p>
+    <p>Three third parties can see your IP address, purely because your browser has to fetch files from them:</p>
     <table>
       <tr><th>Service</th><th>Why it is used</th><th>What it sees</th></tr>
-      <tr><td>GitHub Pages</td><td>Hosts the pages</td><td>IP address, standard server logs</td></tr>
-      <tr><td>Google Fonts</td><td>Loads the typefaces</td><td>IP address</td></tr>
-      <tr><td>Riot Data Dragon</td><td>Loads champion artwork</td><td>IP address</td></tr>
+      <tr><td>GitHub Pages</td><td>Hosts the pages and the app downloads</td><td>IP address, standard server logs</td></tr>
+      <tr><td>Google Fonts</td><td>Loads the typefaces on every page except OMERTA</td><td>IP address</td></tr>
+      <tr><td>Riot Data Dragon</td><td>Loads champion artwork on the Lock page</td><td>IP address</td></tr>
     </table>
-    <p>This is ordinary technical logging that happens whenever a browser requests a file. None of it is combined into a profile of you by KeniX, and KeniX has no access to those logs.</p>
+    <p>This is ordinary technical logging that happens whenever a browser requests a file. None of it is combined into a profile of you by KeniX, and KeniX has no access to those logs. For downloads, GitHub shows KeniX only how many times a file was downloaded.</p>
   </section>
 
   <hr class="rule">
@@ -168,6 +169,42 @@ footer{border-top:1px solid var(--edge);padding:36px 0 52px;background:var(--ste
   <hr class="rule">
 
   <section>
+    <h2>The OMERTA app</h2>
+    <p>OMERTA has no account, no login and no connection to the internet. Nothing it reads or saves leaves your computer, so KeniX holds no data about you from it.</p>
+
+    <h3>What it reads while it runs</h3>
+    <ul>
+      <li><strong>How loud an app is</strong> — the level Windows already measures for the Volume Mixer, for Discord and your browsers. It is a number, not sound.</li>
+      <li><strong>Spotify's volume and window title</strong> — to turn the music down and back up, and to show the current track. Track names are not saved.</li>
+      <li><strong>Names of running programs</strong> — to find the apps above and list the ones you can pick.</li>
+      <li><strong>Whether something is fullscreen</strong> — so notifications stay out of your game.</li>
+    </ul>
+
+    <h3>What it saves on your computer</h3>
+    <ul>
+      <li><strong>Your settings</strong>, the last Spotify volume, and an error log if something goes wrong. All of it sits in <strong>%APPDATA%\OMERTA</strong>.</li>
+      <li><strong>A Windows startup entry</strong>, only if you turn on Start with Windows.</li>
+    </ul>
+    <p>To remove everything, turn off Start with Windows, quit OMERTA, then delete that folder and the app.</p>
+
+    <div class="flag">
+      <h3>It does not listen to your calls</h3>
+      <p>OMERTA <strong>never records or captures voice, from Discord or from your microphone</strong>. It cannot tell who is speaking or what they say.</p>
+    </div>
+
+    <h3>What OMERTA never collects</h3>
+    <ul>
+      <li>Your Discord or Spotify login, messages, friends or playlists.</li>
+      <li>What you watch or visit in your browser. It only knows whether the browser is making sound.</li>
+      <li>Your listening history. Usage statistics are only shown in the window and are gone when you close the app.</li>
+    </ul>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <p style="margin-top:28px">The next three points are about Lock accounts. OMERTA stores nothing outside your own computer.</p>
+
     <h2>Where the data lives</h2>
     <p>Account data is held in <strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore), in Google's <strong>European</strong> region. Google acts as the processor; KeniX decides what is stored and why.</p>
     <p>Google's own handling of that data is covered by their <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy documentation</a>.</p>
@@ -187,11 +224,11 @@ footer{border-top:1px solid var(--edge);padding:36px 0 52px;background:var(--ste
     <ul>
       <li>See a copy of everything stored about you</li>
       <li>Correct anything wrong</li>
-      <li>Delete your account and all its data</li>
+      <li>Delete your Lock account and all its data</li>
       <li>Receive your data in a portable file</li>
       <li>Object to how it is being handled</li>
     </ul>
-    <p>Email <a href="mailto:kenixio777@gmail.com">kenixio777@gmail.com</a> from the address on the account. This is a one-person project, so expect a human reply rather than an instant automated one, within 30 days at the latest.</p>
+    <p>Email <a href="mailto:kenixio777@gmail.com">kenixio777@gmail.com</a> from the address on your Lock account. This is a one-person project, so expect a human reply rather than an instant automated one, within 30 days at the latest.</p>
     <p>If you are unhappy with the response, you can complain to your national data protection authority. In Poland that is the <span style="color:var(--clear)">Urząd Ochrony Danych Osobowych (UODO)</span>.</p>
   </section>
 
@@ -215,9 +252,10 @@ footer{border-top:1px solid var(--edge);padding:36px 0 52px;background:var(--ste
     <div class="foot-links">
       <a href="/">kenix.app</a>
       <a href="/Lock/">Lock</a>
+      <a href="/omerta/">OMERTA</a>
       <a href="https://github.com/kenixxi" rel="noopener">GitHub</a>
     </div>
-    <p class="disclaimer">These are independent projects and are not endorsed by Riot Games. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    <p class="disclaimer">These are independent projects and are not endorsed by Riot Games, Spotify or Discord. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc. Spotify and Discord are trademarks or registered trademarks of their respective owners.</p>
   </div>
 </footer>
 
